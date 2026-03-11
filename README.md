@@ -4,19 +4,19 @@ A full-stack **Retrieval-Augmented Generation (RAG)** chatbot that lets you uplo
 
 ![RAG Architecture](docs/architecture.png)
 
-## ✨ Features
+##  Features
 
-- 📄 **Multi-format ingestion** — PDF, TXT, Markdown, DOCX
-- 🧠 **Semantic search** via ChromaDB + OpenAI embeddings
-- 💬 **Conversational memory** — maintains context across turns
-- 📎 **Source attribution** — every answer cites the relevant chunks
-- 🔄 **MMR retrieval** — Maximal Marginal Relevance for diverse results
-- 🌐 **Clean chat UI** — drag-and-drop upload, session management
-- ⚡ **FastAPI backend** — async, fully typed, OpenAPI docs included
+- Multi-format ingestion** — PDF, TXT, Markdown, DOCX
+- Semantic search** via ChromaDB + OpenAI embeddings
+- Conversational memory** — maintains context across turns
+- Source attribution** — every answer cites the relevant chunks
+- MMR retrieval** — Maximal Marginal Relevance for diverse results
+- Clean chat UI** — drag-and-drop upload, session management
+- FastAPI backend** — async, fully typed, OpenAPI docs included
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -47,7 +47,7 @@ A full-stack **Retrieval-Augmented Generation (RAG)** chatbot that lets you uplo
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -99,7 +99,7 @@ The FastAPI interactive docs are also available at [http://localhost:8000/docs](
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 rag-chatbot/
@@ -118,7 +118,7 @@ rag-chatbot/
 
 ---
 
-## 🔌 API Reference
+##  API Reference
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -154,7 +154,7 @@ rag-chatbot/
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 All settings live in `.env`:
 
@@ -168,7 +168,7 @@ All settings live in `.env`:
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 ```bash
 # Test the API directly
@@ -186,7 +186,7 @@ curl -X POST http://localhost:8000/chat \
 
 ---
 
-## 🛣️ Roadmap
+##  Roadmap
 
 - [ ] Streaming responses (SSE)
 - [ ] Multi-user auth (JWT)
@@ -197,13 +197,13 @@ curl -X POST http://localhost:8000/chat \
 
 ---
 
-## 📜 License
+##  License
 
 MIT — see [LICENSE](LICENSE)
 
 ---
 
-## 🙏 Built With
+##  Built With
 
 - [LangChain](https://www.langchain.com/) — RAG orchestration
 - [ChromaDB](https://www.trychroma.com/) — vector store
